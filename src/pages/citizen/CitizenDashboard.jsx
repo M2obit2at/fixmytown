@@ -10,7 +10,7 @@ export default function CitizenDashboard() {
   const [stats, setStats] = useState(null);
 
 useEffect(() => {
-  api.get('/issues/public-stats')
+  api.get('/api/issues/public-stats')
     .then((res) => {
       setStats({
         totalReports: res.data.TotalReports,
