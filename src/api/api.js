@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://fixmytownapi2026-apcccvhbbwbkfacf.southafricanorth-01.azurewebsites.net'
+  baseURL: import.meta.env.VITE_API_URL || 'https://azurewebsites.net'
 });
 
 api.interceptors.request.use((config) => {
