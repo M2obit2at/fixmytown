@@ -28,7 +28,7 @@ export default function StatisticsCards() {
 
   async function loadStatistics() {
     try {
-      const { data } = await api.get("/issues/public-stats");
+      const { data } = await api.get("/api/issues/public-stats");
 
       setStats(data);
     } catch (err) {
