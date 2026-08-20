@@ -25,7 +25,7 @@ export default function HeroStats() {
 
   async function loadStats() {
     try {
-      const { data } = await api.get("/issues/public-stats");
+      const { data } = await api.get("/api/issues/public-stats");
 
       setStats({
         totalReports: data.TotalReports ?? 0,
