@@ -46,7 +46,7 @@ export default function RecentActivity({
 
   async function loadRecentActivity() {
     try {
-      const { data } = await api.get("/issues/recent");
+      const { data } = await api.get("/api/issues/recent");
       setActivities(data);
     } catch (err) {
       console.error("Failed to load recent activity:", err);
